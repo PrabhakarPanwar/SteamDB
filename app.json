@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.prabhakarpanwarsteam.testing"
     },
     "web": {
       "output": "server",
@@ -37,6 +38,23 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "4e723810-a0bd-4cb0-8768-48d2da58588a"
+      }
+    },
+    "owner": "prabhakarpanwars-team",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/4e723810-a0bd-4cb0-8768-48d2da58588a"
     }
   }
 }
