@@ -19,3 +19,7 @@ export async function fetchStores() {
   const { data } = await axios.get(`${HOST}/stores`);
   return Object.fromEntries(data.map((s) => [s.storeID, s]));
 }
+export async function fetchGame({ gameName }) {
+  const { data } = await axios.get(`${HOST}/games?title=${gameName}`);
+  return data;
+}

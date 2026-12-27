@@ -7,7 +7,7 @@ function Tablayout() {
         options={{ headerShown: false, title: "Home" }}
         name="index"
       />
-      <Tabs.Screen options={{ title: "Contact" }} name="contact" />
+      <Tabs.Screen options={{ title: "Browse" }} name="browse" />
       <Tabs.Screen options={{ title: "Package" }} name="package" />
       <Tabs.Screen options={{ title: "Deal" }} name="deal" />
     </Tabs>
